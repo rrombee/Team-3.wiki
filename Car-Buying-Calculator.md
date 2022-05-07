@@ -1,6 +1,6 @@
 Welcome to the Team-3 wiki!
 
-# Car Buying Assistance Calculator 
+# Car Buying Calculator 
 
 Having trouble figuring out how much your car is going to cost, your monthly payment and the interest when buying a car?
 
