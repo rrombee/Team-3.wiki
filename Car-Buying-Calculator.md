@@ -17,6 +17,6 @@ You will be able to be able to:
 
 Voilà!
 
-When you click the calculation button, the calculator will tell you:
+When you click the Calculate Total Cost button, the calculator will tell you:
 * Car's Total Price
 * Monthly Payment 
