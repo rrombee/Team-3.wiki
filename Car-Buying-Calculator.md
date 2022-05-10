@@ -7,7 +7,7 @@ Having trouble figuring out how much your car is going to cost, your monthly pay
 Have no fear! Our calculator will assist you.
 
 You will be able to be able to:
-* Enter your name & id number
+* Enter your name & customer number
 * Select a car type. 
 * Choose from 3 different options:
  
