@@ -19,4 +19,3 @@ Voilà!
 When you click the calculation button, the calculator will tell you:
 * Car's Total Price
 * Monthly Payment 
-* Interest
